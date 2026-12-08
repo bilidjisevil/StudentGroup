@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1",
+  "defaults": {},
+  "configurations": [
+    {
+      "type": "cppdbg",
+      "name": "Запуск StudentGroup",
+      "project": "main.cpp",
+      "program": "${workspaceRoot}\\StudentGroup.exe",
+      "cwd": "${workspaceRoot}",
+      "MIMode": "gdb",
+      "preLaunchTask": "build-studentgroup",
+      "externalConsole": true
+    }
+  ]
+}

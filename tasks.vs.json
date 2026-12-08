@@ -1,0 +1,30 @@
+{
+  "version": "0.2.1",
+  "tasks": [
+    {
+      "taskLabel": "build-studentgroup",
+      "appliesTo": "*",
+      "type": "launch",
+      "contextType": "general",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-g",
+        "-Wall",
+        "-Wextra",
+        "main.cpp",
+        "AppException.cpp",
+        "Person.cpp",
+        "STUDENT.cpp",
+        "StudentGroup.cpp",
+        "TextProcessor.cpp",
+        "-o",
+        "StudentGroup.exe"
+      ],
+      "cwd": "${workspaceRoot}",
+      "problemMatcher": [
+        "$gcc"
+      ]
+    }
+  ]
+}
